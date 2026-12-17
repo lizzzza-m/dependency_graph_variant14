@@ -1,0 +1,7 @@
+{
+  "package": "B",
+  "repository": "examples/repository.json",
+  "test_mode": true,
+  "version": "1.0",
+  "max_depth": 3
+}
